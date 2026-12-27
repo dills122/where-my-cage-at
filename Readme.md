@@ -1,6 +1,6 @@
-# Where My Cage At (Nick Cage Fan Site)
+# Where My Cage At
 
-Next time you plan a Netflix and chill, why not make it a Nick-casion? Find a place to stream, rent, or buy any Nick Cage's films.
+Find where to stream, rent or buy Nicolas Cage films. The hosted site is currently offline. You can run the tracker locally with your own TMDB API key.
 
 ## Getting Started
 
